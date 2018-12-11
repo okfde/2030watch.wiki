@@ -15,6 +15,6 @@ You can follow the steps described in the [README](https://github.com/okfde/2030
 
 ## Google spreadsheets as 'database'
 The following sources are relevant:
-* [Indicator catalogue](https://docs.google.com/spreadsheets/d/1vLld_aWeFLgKVVkcvkdWevu2N2qGS2GmV3xD-vK9DQY/edit#gid=0) (accessible with the corresponding rights) with sheet "2030watch_data_catalogue": Contains an overview of the SDGs and the corresponding indicators. All listed indicators reference their data sheets, see column 'url'.
+* [Indicator catalogue](https://docs.google.com/spreadsheets/d/1vLld_aWeFLgKVVkcvkdWevu2N2qGS2GmV3xD-vK9DQY/edit#gid=0) (accessible with the corresponding rights) with sheet "2030watch_data_catalogue": Contains an overview of the SDGs and indicators. All indicators reference the corresponding data sheets, see column 'url'.
 * Indicators data sheets: Time series, comparison between countries, references, sources etc. are noted.
-* [SDG content](https://docs.google.com/spreadsheets/d/1flPnzDVS-hiVINPcLeW0151_5nEDAi-taADjA2508PM/edit?ts=5b1fdda5#gid=0) (restricted access) – basically slug, SDG color, label, description – is stored and configurable in this spreadsheet. 
+* [SDG content](https://docs.google.com/spreadsheets/d/1flPnzDVS-hiVINPcLeW0151_5nEDAi-taADjA2508PM/edit?ts=5b1fdda5#gid=0) (restricted access) – slug, SDG color, label, description – is stored and configurable in this spreadsheet. 
