@@ -11,4 +11,4 @@ You can follow the steps described in the [README](https://github.com/okfde/2030
 * The data/content is stored in Google spreadsheets and transformed to JSON files.
 * Travis fetches the current data after pushing/merging code to the master branch. If there are only changes regarding the data files you can trigger a new build manually.
 * SDG and indicator data is mainly stored in the spreadsheets.
-* Travis executes `node data/load-data.js` to fetch, transform and create the following files: indiNav.json, sdgs.json, indicators.json.
+* Travis executes `node data/load-data.js` to fetch, transform and create the following files: `indiNav.json`, `sdgs.json`, `indicators.json`.
