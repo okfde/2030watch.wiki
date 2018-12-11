@@ -1,5 +1,5 @@
 # Local setup
-You can follow the steps described in the [README](https://github.com/okfde/2030watch#2030watch) to get the code running locally. Since it's a npm project all used modules are listed in the `package.json`. The `nuxt.config.js` file contains configurations and modules (nuxt-matomo, @nuxtjs/sitemap) used to generate the website. 
+You can follow the steps described in the [README](https://github.com/okfde/2030watch#2030watch) to get the code running locally. Since it's an npm project all used modules are listed in the `package.json`. The `nuxt.config.js` file contains configurations and modules (nuxt-matomo, @nuxtjs/sitemap) used to generate the website. 
 
 # The project's architecture
 * [www.2030-watch.de](https://www.2030-watch.de) is a static site built with [Nuxt.js](https://nuxtjs.org)/Vue.js.
