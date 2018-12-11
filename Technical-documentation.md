@@ -12,3 +12,9 @@ You can follow the steps described in the [README](https://github.com/okfde/2030
 * Travis fetches the current data after pushing/merging code to the master branch. If there are only changes regarding the data files you can trigger a new build manually.
 * SDG and indicator data is mainly stored in the spreadsheets.
 * Travis executes `node data/load-data.js` to fetch, transform and create the following files: `indiNav.json`, `sdgs.json`, `indicators.json`.
+
+## Google spreadsheets as 'database'
+The following sources are relevant:
+* [Indicator catalogue](https://docs.google.com/spreadsheets/d/1vLld_aWeFLgKVVkcvkdWevu2N2qGS2GmV3xD-vK9DQY/edit#gid=0) (accessible with the corresponding rights) with sheet "2030watch_data_catalogue": Contains an overview with SDGs and the corresponsing indicators. All listed indicators reference the corresponding data sheets, see column 'url'.
+* Indicators data sheets: Time series, comparison between countries, references, sources etc. are noted.
+* [SDG content](https://docs.google.com/spreadsheets/d/1flPnzDVS-hiVINPcLeW0151_5nEDAi-taADjA2508PM/edit?ts=5b1fdda5#gid=0) (you need access rights) – basically slug, SDG color, label, description – is stored and configurable in this spreadsheet. 
